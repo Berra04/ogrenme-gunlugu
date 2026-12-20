@@ -6,3 +6,4 @@ Bu depoda Bilgisayar Mühendisliğine Giriş dersi kapsamında öğrendiğim ve 
 
 | Tarih | Konu | Not dosyası |
 |---|---|---|
+| 20.12.2026 | SQL'de INNER JOIN Kullanımı | [veritabani/inner-join.md](veritabani/inner-join.md) |
